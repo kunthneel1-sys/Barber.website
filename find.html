@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barber</title>
+    <link rel="stylesheet" href="find.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css" integrity="sha384-NvKbDTEnL+A8F/AA5Tc5kmMLSJHUO868P+lDtTpJIeQdGYaUIuLr4lVGOEA1OcMy" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/cferdinandi/smooth-scroll/dist/smooth-scroll.polyfills.min.js"></script>
+</head>
+<body>
+    
+
+    <div id="sideNav">
+       <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="index.html#features">FEATURES</a></li>
+                <li><a href="index.html#service">SERVICES</a></li>
+                <li><a href="index.html#testimonial">TESTIMONIALS</a></li>
+                <li><a href="index.html#footer">MEET US</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div id="menuBtn">
+        <img src="https://www.freeiconspng.com/thumbs/menu-icon/menu-icon-24.png" id="menu">
+    </div>
+
+
+    <section id="findoutmore">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEae9VchEuaX8-aN8qCL3BqIVI967qp7thGet_ivjMYQ&s">
+        <div class="text">
+        <h1>speciality</h1>
+        <p>we and our team provide a special treatment to children'
+            like we will <br> give them a friendly haircut and then they will get 
+            message and mainly in the end they will get a special discount
+            through us .<br> <b>Avail now !!!!!</b>
+        </p>
+        </div>
+    </section>
+
+
+
+
+   
+
+    <!-------- footer ----------->
+
+    <section id="footer">
+        <img src="https://img.magnific.com/premium-vector/vintage-man-face-vector-silhouette-old-barber-shop-logo-template-with-bearded-gentleman-head_911361-100.jpg" class="footer-img">
+         <div class="title-text">
+            <p>CONTACT</p>
+            <h1>Visit Shop Today</h1>
+        </div>
+        <div class="footer-row">
+            <div class="footer-left">
+                <h1>Opening Hours</h1>
+                <p>Monday to Friday - 9am to 9pm</p>
+                 <p>Saturday and Sunday - 8am to 11pm</p>
+            </div>
+            <div class="footer-right">
+                <h1>Get In Touch</h1>
+                 <p>#30 abc Colony, xyz City In<i class="fa-solid fa-location-dot"></i></p>
+                 <p>example@website.com<i class="fa-solid fa-paper-plane"></i></p>
+                 <p>+1 123456789<i class="fa-solid fa-phone"></i></p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        var menuBtn = document.getElementById("menuBtn")
+         var sideNav = document.getElementById("sideNav")
+          var menu = document.getElementById("menu")
+
+          sideNav.style.right = "-250px";
+
+           menuBtn.onclick = function(){
+            if(sideNav.style.right == "-250px"){
+                sideNav.style.right = "0";
+                menu.src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSmVg-yFpONgZMPssBfcv8LxEti4Cnm_TSVEy0Mg5GEVuTB3T6iP8dGd2I&s=10";
+            }
+            else{
+              sideNav.style.right = "-250px";
+               menu.src = "https://www.freeiconspng.com/thumbs/menu-icon/menu-icon-24.png";   
+            }
+           }
+
+           var scroll = new SmoothScroll('a[href*="#"]', {
+	speed: 1000,
+	speedAsDuration: true
+});
+    </script>
+    
+</body>
+</html>
